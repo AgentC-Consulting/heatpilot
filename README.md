@@ -106,9 +106,9 @@ flowchart LR
 
 ## What's new
 
+- **1.3.0** · See every Mac's heat from one place: one command reports temperatures, fans and cooling level to a fleet dashboard. [Notes](docs/RELEASE_NOTES_v1.3.0.md) · [Fleet status](docs/fleet-status.md)
 - **1.2.1** · A managed Mac's administrator can start the fan helper at install, so cooling works from the first boot. [Notes](docs/RELEASE_NOTES_v1.2.1.md)
 - **1.2.0** · Autopilot, and cooling at the login window on managed Macs. [Notes](docs/RELEASE_NOTES_v1.2.0.md)
-- **1.1.3** · Faster spin-up, Preferences after setup, and a drag-to-land installer. [Notes](docs/RELEASE_NOTES_v1.1.3.md)
 
 ## Questions
 
@@ -166,7 +166,7 @@ spctl -a -t open --context context:primary-signature -vv HeatPilot-Installer.dmg
 ```
 
 HeatPilot checks for updates once a day and installs only updates that carry our signature.
-Release notes: [1.2.1](docs/RELEASE_NOTES_v1.2.1.md) · [1.2.0](docs/RELEASE_NOTES_v1.2.0.md) · [1.1.3](docs/RELEASE_NOTES_v1.1.3.md) · [1.1.2](docs/RELEASE_NOTES_v1.1.2.md) · [1.1.1](docs/RELEASE_NOTES_v1.1.1.md) · [1.1.0](docs/RELEASE_NOTES_v1.1.0.md) · [1.0.0](docs/RELEASE_NOTES_v1.0.0.md)
+Release notes: [1.3.0](docs/RELEASE_NOTES_v1.3.0.md) · [1.2.1](docs/RELEASE_NOTES_v1.2.1.md) · [1.2.0](docs/RELEASE_NOTES_v1.2.0.md) · [1.1.3](docs/RELEASE_NOTES_v1.1.3.md) · [1.1.2](docs/RELEASE_NOTES_v1.1.2.md) · [1.1.1](docs/RELEASE_NOTES_v1.1.1.md) · [1.1.0](docs/RELEASE_NOTES_v1.1.0.md) · [1.0.0](docs/RELEASE_NOTES_v1.0.0.md)
 
 </details>
 
