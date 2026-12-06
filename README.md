@@ -106,7 +106,7 @@ flowchart LR
 
 ## What's new
 
-- **1.3.0** · See every Mac's heat from one place: one command reports temperatures, fans and cooling level to a fleet dashboard. [Notes](docs/RELEASE_NOTES_v1.3.0.md) · [Fleet status](docs/fleet-status.md)
+- **1.3.0** · See every Mac's heat from one place: one command prints this Mac's temperatures, fans and cooling level for your own fleet dashboard to read. It sends nothing anywhere. [Notes](docs/RELEASE_NOTES_v1.3.0.md) · [Fleet status](docs/fleet-status.md)
 - **1.2.1** · A managed Mac's administrator can start the fan helper at install, so cooling works from the first boot. [Notes](docs/RELEASE_NOTES_v1.2.1.md)
 - **1.2.0** · Autopilot, and cooling at the login window on managed Macs. [Notes](docs/RELEASE_NOTES_v1.2.0.md)
 
