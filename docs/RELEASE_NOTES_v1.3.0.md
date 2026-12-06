@@ -4,7 +4,7 @@ Signed with Apple Developer ID (AgentC Consulting LLC), notarized by Apple, and 
 
 ## What's new
 
-- **See every Mac's heat from one place.** One command now prints this Mac's temperatures, fans and cooling level, ready for your own dashboard that watches several Macs. HeatPilot sends nothing anywhere; your tools read it on the Mac. Details for admins: [Fleet status](https://github.com/AgentC-Consulting/heatpilot/blob/main/docs/fleet-status.md).
+- **See every Mac's heat from one place.** One command now prints this Mac's temperatures, fans and cooling level, ready for your own dashboard that watches several Macs. The command sends nothing off the Mac; your tools read it there. Details for admins: [Fleet status](https://github.com/AgentC-Consulting/heatpilot/blob/main/docs/fleet-status.md).
 - **The right version number everywhere.** Autopilot now reports the same version as the app it ships in.
 
 1.1.0 and later update themselves. To get it now, choose Check for Updates… in the menu.
