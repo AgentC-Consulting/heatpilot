@@ -30,7 +30,7 @@ changes nothing.
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-06T12:00:00Z",
-  "heatpilotVersion": "1.3.0",
+  "heatpilotVersion": "1.4.0",
   "mac": { "model": "Mac16,10", "macOSVersion": "26.5" },
   "thermal": {
     "controlTemperatureC": 65.1, "controlTemperatureF": 149.2,
