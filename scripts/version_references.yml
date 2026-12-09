@@ -1,0 +1,45 @@
+# Where this repository shows its current version. Read by
+# scripts/version_references.rb. At a release, set VERSION to the new
+# version, add its "What's new" entry, its release notes and its
+# three `allowed_text` lines below, then run `ruby scripts/version_references.rb write`.
+# CI runs `check`, and .github/workflows/version-is-current.yml fails each day
+# until VERSION names the latest release and the tap's cask.
+# In every `text`, {version} stands for the version and the rest is literal.
+
+# The one place the version is typed: the newest published release.
+source: {path: VERSION, text: "{version}\n"}
+
+# Newest first; the first version here that is not the current one is the
+# previous version, whose leftovers `check` also looks for.
+previous: {path: README.md, text: "\n- **{version}** · "}
+
+# Text that `write` updates. Each is in its file once, or `count:` times.
+# When other text is joined to the version by a hyphen, include it.
+references:
+  - {path: .github/ISSUE_TEMPLATE/fan-behavior.yml, text: "placeholder: \"{version}\""}
+  - {path: docs/fleet-status.md, text: "\"heatpilotVersion\": \"{version}\","}
+
+# Files searched for the current or previous version typed anywhere else.
+scan:
+  - README.md
+  - SUPPORT.md
+  - docs/*.md
+  - .github/ISSUE_TEMPLATE/*.yml
+
+# Files that hold no dotted number, such as 1.4 or 1.4.x.
+version_free: [SECURITY.md]
+
+# History stays as written: whole files, and a version right after one of
+# these words.
+history_files: [docs/RELEASE_NOTES_v*.md]
+history_words: [since, before, until, added in, changed in, fixed in, new in]
+
+# Sentences, as {path, text}, whose numbers stay as written: each release's
+# "What's new" entry and the links to its notes.
+allowed_text:
+  - {path: README.md, text: "- **1.4.0** · "}
+  - {path: README.md, text: "[Notes](docs/RELEASE_NOTES_v1.4.0.md)"}
+  - {path: README.md, text: "[1.4.0](docs/RELEASE_NOTES_v1.4.0.md)"}
+  - {path: README.md, text: "- **1.3.0** · "}
+  - {path: README.md, text: "[Notes](docs/RELEASE_NOTES_v1.3.0.md)"}
+  - {path: README.md, text: "[1.3.0](docs/RELEASE_NOTES_v1.3.0.md)"}
