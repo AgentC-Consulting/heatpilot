@@ -6,10 +6,13 @@ name: Version is current
 # version-references check keeps the pages equal to VERSION. To fix a failure,
 # follow the top of scripts/version_references.yml.
 #
-# It runs when a release is published, and daily. The daily check in
-# AgentC-Consulting/homebrew-tap compares the same cask, release and appcast,
-# and keeps running when this repository is quiet for 60 days and GitHub
-# turns this schedule off.
+# It runs when a release is published, and daily. At the release the tap's
+# cask pull request has not merged yet, so that run skips the cask step;
+# .github/workflows/casks-are-current.yml in AgentC-Consulting/homebrew-tap
+# checks the cask, its sha256 and the appcast on every push to the tap's main,
+# and daily, so it covers the cask once that pull request merges. It also keeps
+# running when this repository is quiet for 60 days and GitHub turns this
+# schedule off.
 on:
   release:
     types: [published]
@@ -37,7 +40,7 @@ jobs:
           echo "Latest release: $latest. VERSION: $version."
           test "$version" = "$latest"
       - name: The tap's cask installs that version
-        if: always()
+        if: always() && github.event_name != 'release'
         run: |
           cask=$(gh api -H "Accept: application/vnd.github.raw" \
             "repos/AgentC-Consulting/homebrew-tap/contents/Casks/heatpilot.rb" \
