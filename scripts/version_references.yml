@@ -2,8 +2,9 @@
 # scripts/version_references.rb. At a release, set VERSION to the new
 # version, add its "What's new" entry, its release notes and its
 # three `allowed_text` lines below, then run `ruby scripts/version_references.rb write`.
-# CI runs `check`, and .github/workflows/version-is-current.yml fails each day
-# until VERSION names the latest release and the tap's cask.
+# CI runs `check`. .github/workflows/version-is-current.yml runs when the
+# release is published, and daily: it fails until VERSION names the latest
+# release, the tap's cask and that release's appcast.
 # In every `text`, {version} stands for the version and the rest is literal.
 
 # The one place the version is typed: the newest published release.
